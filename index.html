@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Досвід організації підготовки управлінського персоналу у високорозвинутих країнах</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ece9f7;font-family:Manrope,"Segoe UI",sans-serif;color:#1c2044;height:100vh;overflow:hidden}
+#st{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:0 0}
+.s{position:absolute;inset:0;padding:38px 56px 42px;overflow:hidden;opacity:0;visibility:hidden;transform:scale(1.05);transition:opacity .7s,transform .9s,visibility .7s;
+background:radial-gradient(circle at 94% 4%,color-mix(in srgb,var(--a,#6366f1) 30%,transparent),transparent 42%),radial-gradient(circle at 2% 100%,color-mix(in srgb,var(--a,#6366f1) 16%,transparent),transparent 40%),#fbf9ff}
+.s::before{content:"";position:absolute;left:0;top:0;right:0;height:9px;background:var(--a,#6366f1)}
+.s.on{opacity:1;visibility:visible;transform:none}
+.col{display:flex;flex-direction:column;gap:14px}.col>.m{flex:1;min-height:0}
+h1,h2,h3,h4{font-family:Montserrat,sans-serif;line-height:1.2}
+h2{font-size:35px;color:#1c2044}
+.r{opacity:0;transform:translateY(26px)}.z{transform:scale(.8)}.l{transform:translateX(-50px)}
+.on .r{animation:in .8s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(.2s + var(--i,0)*.12s)}
+@keyframes in{to{opacity:1;transform:none}}
+.fg{width:54px;height:36px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.28);vertical-align:middle;margin-right:14px;flex:none}
+.ph{position:relative;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,var(--a,#6366f1),color-mix(in srgb,var(--a,#6366f1) 40%,#ec4899));display:flex;align-items:flex-end;justify-content:center;box-shadow:0 8px 22px rgba(40,30,100,.2)}
+.ph i{position:absolute;inset:0;background-position:center;background-repeat:no-repeat;opacity:0;transition:opacity 1s}
+.ph .bl{background-size:cover;filter:blur(14px);transform:scale(1.25)}.ph .fo{background-size:contain;z-index:1}.ph.has i{opacity:1}
+.ph::before{content:attr(data-e);position:absolute;top:40%;left:50%;transform:translate(-50%,-50%);font-size:52px}
+.ph::after{content:attr(data-c);position:relative;z-index:1;color:#fff;font-size:13px;font-weight:700;padding:6px;text-align:center;text-shadow:0 1px 4px rgba(0,0,0,.5)}
+.ph.has::before,.ph.has::after{display:none}
+.src{position:absolute;left:56px;bottom:12px;font-size:12.5px;color:#6b6f93}
+.card{background:#fff;border:1px solid #e6e3f6;border-radius:18px;padding:16px 18px;box-shadow:0 8px 24px rgba(60,50,130,.10)}
+.tag{display:inline-block;background:var(--a,#6366f1);color:#fff;border-radius:99px;padding:5px 16px;font-size:16px;font-weight:800}
+.bar{text-align:center;font-size:21px;font-weight:800;color:#fff;background:linear-gradient(90deg,#6366f1,#ec4899);border-radius:16px;padding:15px}
+.fact{background:#fff;border-left:6px solid var(--a);border-radius:14px;padding:13px 20px;font-size:17.5px;line-height:1.4;box-shadow:0 6px 18px rgba(60,50,130,.1);font-weight:600}.fact b{color:var(--a)}
+/* cover & finish */
+.c1,.c12{color:#fff;display:grid;grid-template-columns:1fr 440px;gap:40px;padding:50px 60px}
+.c1{--a:#f3e6c0;background:linear-gradient(135deg,#454f86,#5f70ac 60%,#8394c4)}
+.c12{--a:#14b8a6;background:linear-gradient(135deg,#3f6f93,#4f6fb0 60%,#6b78b8)}
+.c1::before,.c12::before{display:none}.c1 h1,.c12 h2{color:#fff}.c1 .src,.c12 .src{color:#fff;opacity:.8}
+.c1 .tx,.c12 .tx{display:flex;flex-direction:column;justify-content:space-between}
+.top{font-size:23px;font-weight:800;color:#f3e6c0}
+.c1 .tag{background:rgba(255,255,255,.2)}
+.c1 h1{font-size:46px;margin:20px 0}
+.by{font-size:22px;font-weight:700;border-left:5px solid #f3e6c0;padding-left:16px}
+.cov{width:100%;height:100%}
+.fr{border:8px solid #fff;border-radius:22px;height:100%;rotate:-2deg;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+/* 2 */
+.g2{display:grid;grid-template-columns:500px 1fr;gap:28px}
+.g2 .lf{display:flex;flex-direction:column;gap:14px}.g2 .lf .card{flex:1;font-size:18.5px;line-height:1.45;display:flex;flex-direction:column;justify-content:center}
+.g2 .lf .tag{align-self:flex-start;margin-bottom:8px}
+.comp{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:16px}
+.comp .card{text-align:center;font-weight:800;font-size:20px;border-bottom:6px solid var(--c);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.comp span{font-size:50px;margin-bottom:8px}.comp small{font-size:15.5px;font-weight:600;color:#555a85;margin-top:6px;line-height:1.3}
+/* 3 */
+.m3{display:flex;flex-direction:column;gap:16px}.row5{flex:1;display:flex;gap:14px}.row5 .card{flex:1;border-top:7px solid var(--c);display:flex;flex-direction:column;justify-content:space-between}
+.row5 span{font-size:44px}.row5 h4{font-size:19px;margin:6px 0}.row5 p{font-size:16.5px;line-height:1.4}.row5 em{font-style:normal;font-size:15px;color:#555a85;font-weight:600;line-height:1.35}.row5 b{font-size:17px;color:var(--c)}
+/* countries */
+.cols{display:grid;grid-template-columns:1fr 520px;gap:30px}.cols.rev{grid-template-columns:520px 1fr}.cols.rev .R{order:-1}
+.L{display:flex;flex-direction:column;justify-content:space-between}
+.L ul{list-style:none}.L li{font-size:20px;line-height:1.4;padding:8px 0 8px 28px;position:relative}.L li::before{content:"";position:absolute;left:0;top:17px;width:13px;height:13px;border-radius:50%;background:var(--a)}
+.viz{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.viz b{background:var(--a);color:#fff;padding:11px 17px;border-radius:12px;font-size:17px}.viz i{font-style:normal;color:var(--a);font-weight:800;font-size:20px}
+.why{background:#fff;border:2px solid var(--a);padding:14px 18px;border-radius:14px;font-size:18.5px;line-height:1.4;font-weight:700}
+.R{display:flex;flex-direction:column;gap:14px}.R .card{flex:1;min-height:0;display:flex;gap:16px;align-items:center;padding:10px}
+.R .ph{width:210px;align-self:stretch;flex:none}.R h4{font-size:18px;margin-bottom:6px;color:var(--a)}.R p{font-size:15.5px;line-height:1.35}
+/* 9 */
+.t9{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:16px}.t9 .card{display:flex;flex-direction:column;justify-content:center}.t9 .card span{font-size:46px}.t9 h4{margin:6px 0;font-size:20px}.t9 p{font-size:17px;line-height:1.4}
+.t9 em{display:block;margin-top:8px;font-size:15.5px;color:var(--a);font-style:normal;font-weight:800}
+.m9{display:flex;flex-direction:column;gap:16px}.m9 .t9{flex:1}
+/* 10 */
+.tb{display:grid;grid-template-columns:230px 1.2fr 1.4fr 1fr;grid-template-rows:auto repeat(6,1fr);gap:10px}
+.tb>div{padding:8px 16px;border-radius:14px;font-size:18px;line-height:1.35;background:#fff;border:1px solid #e6e3f6;box-shadow:0 4px 14px rgba(60,50,130,.07);font-weight:600;display:flex;align-items:center}
+.tb .h{background:none;border:0;box-shadow:none;font-weight:800;color:var(--a);padding:2px 14px;font-size:19px}.tb .k{font-weight:800;font-size:19px;color:#fff;background:var(--c);border:0}.tb .fg{width:40px;height:27px;margin-right:12px}
+/* 11 */
+.m11{display:flex;flex-direction:column;gap:16px}
+.fw{display:flex;align-items:center;gap:12px}.fw .card{flex:1;text-align:center;font-weight:800;font-size:22px;padding:20px;display:flex;align-items:center;justify-content:center}.fw i{font-size:34px;font-style:normal;color:var(--a)}
+.fw .card:nth-child(3){background:#6366f1;color:#fff}.fw .card:nth-child(5){background:#22c55e;color:#fff}
+.ch{flex:1;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:1fr 1fr;gap:14px}.ch .card{font-size:18px;line-height:1.3;font-weight:800;display:flex;flex-direction:column;justify-content:center}.ch span{font-size:34px;margin-bottom:6px}.ch small{font-size:15px;font-weight:600;color:#555a85;margin-top:6px}
+/* 12 */
+.c12 .tx{justify-content:center}.c12 ul{list-style:none;margin:14px 0 10px}.c12 li{font-size:21px;line-height:1.35;padding:9px 0 9px 40px;position:relative;font-weight:600}
+.c12 li::before{content:"✓";position:absolute;left:0;color:#f3e6c0;font-weight:800}
+.q{margin-top:16px;font-family:Montserrat,sans-serif;font-size:24px;line-height:1.35;font-weight:700;border-left:6px solid #f3e6c0;padding-left:20px}
+#bar{position:fixed;left:0;bottom:0;height:5px;background:linear-gradient(90deg,#6366f1,#ec4899,#f59e0b);transition:width .5s}
+#cnt{position:fixed;right:14px;bottom:10px;font-size:13px;color:#6b6f93}
+#fsBtn{position:fixed;right:12px;bottom:32px;z-index:50;width:38px;height:38px;border:0;border-radius:50%;background:rgba(28,32,68,.6);color:#fff;font-size:20px;line-height:1;cursor:pointer;opacity:.5;transition:opacity .2s;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#fsBtn:hover{opacity:1}
+@media(prefers-reduced-motion:reduce){.s,.r,.ph i{transition:none!important;animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="f-us" viewBox="0 0 60 40"><rect width="60" height="40" fill="#fff"/><path fill="#b22234" d="M0 0h60v3.1H0zM0 6.2h60v3.1H0zM0 12.3h60v3.1H0zM0 18.5h60v3.1H0zM0 24.6h60v3.1H0zM0 30.8h60v3.1H0zM0 36.9h60V40H0z"/><rect width="24" height="21.5" fill="#3c3b6e"/><path d="M3 3.5h18M3 8h18M3 12.5h18M3 17h18" stroke="#fff" stroke-width="1.6" stroke-dasharray="1.6 2.6"/></symbol>
+<symbol id="f-de" viewBox="0 0 60 40"><rect width="60" height="13.4" fill="#000"/><rect y="13.3" width="60" height="13.4" fill="#d00"/><rect y="26.6" width="60" height="13.4" fill="#ffce00"/></symbol>
+<symbol id="f-jp" viewBox="0 0 60 40"><rect width="60" height="40" fill="#fff"/><circle cx="30" cy="20" r="12" fill="#bc002d"/></symbol>
+<symbol id="f-fr" viewBox="0 0 60 40"><rect width="20" height="40" fill="#0055a4"/><rect x="20" width="20" height="40" fill="#fff"/><rect x="40" width="20" height="40" fill="#ef4135"/></symbol>
+<symbol id="f-ch" viewBox="0 0 60 40"><rect width="60" height="40" fill="#da291c"/><path d="M26 8h8v24h-8zM18 16h24v8H18z" fill="#fff"/></symbol>
+<symbol id="f-ua" viewBox="0 0 60 40"><rect width="60" height="20" fill="#0057b7"/><rect y="20" width="60" height="20" fill="#ffd700"/></symbol>
+<symbol id="f-gb" viewBox="0 0 60 40"><g transform="scale(1 1.3333)"><clipPath id="gbc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><rect width="60" height="30" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#gbc)" stroke="#c8102e" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#c8102e" stroke-width="6"/></g></symbol>
+</defs></svg>
+<div id="st">
+
+<section class="s c1"><div class="tx">
+<div class="top r">Сучасні технології управління людськими ресурсами</div>
+<div><span class="tag r">Лідерство · Освіта · Практика</span><h1 class="r">Досвід організації підготовки управлінського персоналу у високорозвинутих країнах</h1></div>
+<div class="by r">Підготувала Первак Марія, група ЕКММ-11с</div></div>
+<svg class="cov r z" viewBox="0 0 440 560"><circle cx="220" cy="300" r="210" fill="#fff" opacity=".1"/><circle cx="220" cy="300" r="150" fill="#fff" opacity=".1"/>
+<polygon points="70,120 140,92 210,120 140,148" fill="#f3e6c0"/><path d="M102,134v26q38,22 76,0v-26" fill="#e3cf94"/><path d="M210,120v34" stroke="#f3e6c0" stroke-width="4"/><circle cx="210" cy="158" r="6" fill="#f3e6c0"/>
+<rect x="30" y="400" width="76" height="90" rx="10" fill="#c7d2fe"/><rect x="106" y="340" width="76" height="150" fill="#a5b4fc"/><rect x="182" y="280" width="76" height="210" fill="#93c5fd"/><rect x="258" y="220" width="76" height="270" fill="#99f6e4"/><rect x="334" y="160" width="76" height="330" rx="10" fill="#f3e6c0"/>
+<g fill="#fff"><circle cx="68" cy="354" r="13"/><rect x="55" y="370" width="26" height="30" rx="10"/><circle cx="144" cy="294" r="13"/><rect x="131" y="310" width="26" height="30" rx="10"/><circle cx="220" cy="234" r="13"/><rect x="207" y="250" width="26" height="30" rx="10"/><circle cx="296" cy="174" r="13"/><rect x="283" y="190" width="26" height="30" rx="10"/><circle cx="372" cy="114" r="13"/><rect x="359" y="130" width="26" height="30" rx="10"/></g>
+<path d="M392 160V76" stroke="#fff" stroke-width="4"/><path d="M392 76l38 14-38 14z" fill="#f9a8d4"/>
+<g stroke="#fff" opacity=".45" stroke-width="2"><path d="M300 70L350 40L400 55M300 70L270 110"/></g><g fill="#fff" opacity=".7"><circle cx="300" cy="70" r="6"/><circle cx="350" cy="40" r="5"/><circle cx="400" cy="55" r="5"/><circle cx="270" cy="110" r="5"/></g>
+<rect x="20" y="490" width="400" height="6" rx="3" fill="#fff" opacity=".4"/></svg></section>
+
+<section class="s col" style="--a:#6366f1"><h2 class="r l">Чому підготовка управлінців є важливою?</h2>
+<div class="g2 m"><div class="lf">
+<div class="card r"><b>Підготовка управлінського персоналу</b> — цілеспрямований розвиток знань, умінь і лідерських якостей менеджерів на всіх рівнях управління.</div>
+<div class="card r"><b>Цілі:</b> якісні рішення, готовність до змін, кадровий резерв.<br><b>Завдання:</b> розвинути компетентності, підготувати наступників, закріпити культуру компанії.</div>
+<div class="card r"><span class="tag">Чому інвестують</span>Керівник визначає результат команди: слабкі менеджери — це втрати часу, ресурсів і талантів.</div></div>
+<div class="comp"><div class="card r z" style="--c:#6366f1"><span>🧭</span>Лідерство<small>вести за собою й надихати</small></div><div class="card r z" style="--c:#ec4899"><span>♟️</span>Стратегічне мислення<small>бачити на кілька кроків уперед</small></div><div class="card r z" style="--c:#f59e0b"><span>💬</span>Комунікація<small>чути, пояснювати, переконувати</small></div><div class="card r z" style="--c:#06b6d4"><span>💻</span>Цифрова грамотність<small>дані, автоматизація, ШІ</small></div><div class="card r z" style="--c:#22c55e"><span>🔄</span>Управління змінами<small>вести команду крізь трансформації</small></div><div class="card r z" style="--c:#ef4444"><span>❤️</span>Емоційний інтелект<small>розуміти себе та інших</small></div></div></div></section>
+
+<section class="s col" style="--a:#ec4899"><h2 class="r l">Основні світові моделі підготовки управлінського персоналу</h2>
+<div class="m m3"><div class="row5">
+<div class="card r z" style="--c:#3b82f6"><div><span>🎓</span><h4>Академічна підготовка у бізнес-школах</h4><p>MBA, кейси, системні знання з менеджменту</p></div><em>Приклади: HBS, LBS, IMD</em><b>Широкий кругозір</b></div>
+<div class="card r z" style="--c:#f59e0b"><div><span>🏢</span><h4>Корпоративне навчання</h4><p>Програми під стратегію й цінності компанії</p></div><em>Приклад: GE Crotonville</em><b>Зв'язок із бізнесом</b></div>
+<div class="card r z" style="--c:#ef4444"><div><span>🤝</span><h4>Наставництво та коучинг</h4><p>Індивідуальний супровід досвідченим керівником</p></div><em>Приклад: японські компанії, Unilever</em><b>Передача досвіду</b></div>
+<div class="card r z" style="--c:#14b8a6"><div><span>🛠️</span><h4>Навчання через практику</h4><p>Проєкти, ротація, навчання на робочому місці</p></div><em>Приклад: Siemens, Bosch, Toyota</em><b>Реальні навички</b></div>
+<div class="card r z" style="--c:#8b5cf6"><div><span>🚀</span><h4>Leadership Development Programs</h4><p>Програми для майбутніх керівників</p></div><em>Приклад: Unilever Future Leaders Programme</em><b>Кадровий резерв</b></div></div>
+<div class="bar r">Найсильніші системи поєднують усі п'ять підходів</div></div></section>
+
+<div id="mid"></div>
+
+<section class="s col" style="--a:#0891b2"><h2 class="r l">Сучасні технології підготовки управлінського персоналу</h2>
+<div class="m m9"><div class="t9">
+<div class="card r z"><span>🖥️</span><h4>Онлайн-платформи</h4><p>Дистанційне навчання без прив'язки до місця й часу</p><em>HBS Online (з 2014 р. як HBX), Coursera</em></div>
+<div class="card r z"><span>🤖</span><h4>Штучний інтелект</h4><p>Персональна траєкторія навчання за результатами оцінювання</p><em>Адаптивні платформи розвитку</em></div>
+<div class="card r z"><span>🎮</span><h4>Бізнес-симуляції</h4><p>Керівник «проживає» наслідки рішень у безпечному середовищі</p><em>Harvard Business Publishing</em></div>
+<div class="card r z"><span>🥽</span><h4>VR / AR</h4><p>Тренування складних розмов і ситуацій у віртуальній реальності</p><em>Walmart Academies (Strivr)</em></div>
+<div class="card r z"><span>📊</span><h4>Оцінювання компетентностей</h4><p>Цифрові assessment-платформи, оцінювання 360°</p><em>Дані замість інтуїції</em></div>
+<div class="card r z"><span>🧭</span><h4>Менторство й ІПР</h4><p>Індивідуальні програми розвитку зі зворотним зв'язком</p><em>Технології + людина</em></div></div>
+<div class="bar r" style="background:linear-gradient(90deg,#06b6d4,#6366f1)">Від «одного курсу для всіх» — до персональної траєкторії</div></div>
+<div class="src">Джерела: hbsp.harvard.edu · online.hbs.edu · strivr.com</div></section>
+
+<section class="s col" style="--a:#d97706"><h2 class="r l">Порівняння досвіду високорозвинутих країн</h2>
+<div class="tb m">
+<div class="h">Країна</div><div class="h">Ключова модель</div><div class="h">Головна перевага</div><div class="h">Приклади</div>
+<div class="k r" style="--c:#3b82f6"><svg class="fg" viewBox="0 0 60 40"><use href="#f-us"/></svg>США</div><div class="r">Бізнес-кейси, бізнес-школи</div><div class="r">Лідерство та інновації</div><div class="r">HBS, Stanford GSB, GE</div>
+<div class="k r" style="--c:#d97706"><svg class="fg" viewBox="0 0 60 40"><use href="#f-de"/></svg>Німеччина</div><div class="r">Дуальна освіта</div><div class="r">Практична підготовка, співпраця з підприємствами</div><div class="r">Siemens, Bosch, DHBW</div>
+<div class="k r" style="--c:#dc2626"><svg class="fg" viewBox="0 0 60 40"><use href="#f-jp"/></svg>Японія</div><div class="r">Наставництво, OJT, ротація</div><div class="r">Безперервне навчання, Kaizen</div><div class="r">Toyota, Honda</div>
+<div class="k r" style="--c:#7c3aed"><svg class="fg" viewBox="0 0 60 40"><use href="#f-gb"/></svg>Велика Британія</div><div class="r">Професійні стандарти</div><div class="r">Сертифікація та розвиток компетентностей</div><div class="r">CMI, LBS, Unilever</div>
+<div class="k r" style="--c:#0d9488"><svg class="fg" viewBox="0 0 60 40"><use href="#f-ch"/></svg>Швейцарія</div><div class="r">Міжнародна управлінська освіта</div><div class="r">Executive Education, міжкультурність</div><div class="r">IMD, Nestlé, ABB</div>
+<div class="k r" style="--c:#2563eb"><svg class="fg" viewBox="0 0 60 40"><use href="#f-fr"/></svg>Франція</div><div class="r">Grandes écoles, конкурсний відбір</div><div class="r">Сильна мережа випускників, міжнародність</div><div class="r">HEC Paris, INSEAD, ENA</div></div>
+<div class="src">Джерела: офіційні сайти зазначених установ і компаній</div></section>
+
+<section class="s col" style="--a:#22c55e"><h2 class="r l">Що Україна може запозичити з міжнародного досвіду?</h2>
+<div class="m m11"><div class="fw"><div class="card r z">🌍 Міжнародний досвід</div><i class="r">→</i><div class="card r z"><svg class="fg" viewBox="0 0 60 40"><use href="#f-ua"/></svg>Адаптація в Україні</div><i class="r">→</i><div class="card r z">🏆 Ефективний менеджмент</div></div>
+<div class="ch">
+<div class="card r"><span>🏭</span>Співпраця університетів із бізнесом<small>Ідея: дуальна освіта (Німеччина)</small></div><div class="card r"><span>🏢</span>Розвиток корпоративних університетів<small>Ідея: GE Crotonville (США)</small></div><div class="card r"><span>🚀</span>Програми для майбутніх керівників<small>Ідея: Unilever (Велика Британія)</small></div><div class="card r"><span>🤝</span>Наставництво та коучинг<small>Ідея: OJT і наставники (Японія)</small></div>
+<div class="card r"><span>🤖</span>Цифрові технології та ШІ<small>Ідея: симуляції, VR, платформи</small></div><div class="card r"><span>🌐</span>Міжнародні програми й обмін досвідом<small>Ідея: IMD, INSEAD</small></div><div class="card r"><span>♾️</span>Культура безперервного навчання<small>Ідея: Kaizen (Японія)</small></div><div class="card r" style="background:#22c55e;color:#fff"><span>📈</span>Вища якість управління підприємствами<small style="color:#fff">Очікуваний результат</small></div></div></div>
+<div class="src">Українські бізнес-школи: KSE, Києво-Могилянська бізнес-школа, Lviv Business School УКУ</div></section>
+
+<section class="s c12"><div class="tx"><h2 class="r l">Висновки</h2>
+<ul><li class="r">Підготовка управлінців — стратегічна інвестиція в розвиток компанії</li><li class="r">Кожна країна має власну модель навчання керівників</li><li class="r">Найефективніші системи поєднують теорію, практику й безперервний розвиток</li><li class="r">Сучасний керівник постійно вдосконалює свої компетентності</li><li class="r">Міжнародний досвід — основа вдосконалення підготовки управлінців в Україні</li></ul>
+<p class="q r">Сильні компанії починаються із сильних керівників, а сильні керівники — з якісної освіти та постійного розвитку.</p></div>
+<svg class="cov r z" viewBox="0 0 440 560"><circle cx="220" cy="270" r="205" fill="#fff" opacity=".1"/><circle cx="220" cy="270" r="145" fill="#fff" opacity=".1"/><g stroke="#f3e6c0" stroke-width="5" stroke-linecap="round"><path d="M220 36v-16M158 60l-12-12M282 60l12-12M136 118h-18M304 118h18"/></g><circle cx="220" cy="118" r="46" fill="#f3e6c0"/><rect x="202" y="160" width="36" height="22" rx="6" fill="#e3cf94"/><path d="M205 190h30" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M220 196V270" stroke="#f3e6c0" stroke-width="3" stroke-dasharray="6 6"/><path d="M70 340L145 320L220 296L295 320L370 340" stroke="#fff" stroke-width="2" opacity=".5" fill="none" stroke-dasharray="5 5"/><rect x="44" y="366" width="52" height="114" rx="26" fill="#99f6e4"/><circle cx="70" cy="340" r="22" fill="#fff"/><rect x="119" y="346" width="52" height="134" rx="26" fill="#93c5fd"/><circle cx="145" cy="320" r="22" fill="#fff"/><rect x="194" y="322" width="52" height="158" rx="26" fill="#f9a8d4"/><circle cx="220" cy="296" r="22" fill="#fff"/><rect x="269" y="346" width="52" height="134" rx="26" fill="#fde68a"/><circle cx="295" cy="320" r="22" fill="#fff"/><rect x="344" y="366" width="52" height="114" rx="26" fill="#c7d2fe"/><circle cx="370" cy="340" r="22" fill="#fff"/><rect x="20" y="480" width="400" height="8" rx="4" fill="#fff" opacity=".45"/><g fill="#fff" opacity=".75"><circle cx="60" cy="150" r="6"/><circle cx="380" cy="170" r="6"/><circle cx="90" cy="220" r="4"/><circle cx="350" cy="240" r="4"/></g></svg></section>
+</div>
+<div id="bar"></div><div id="cnt"></div>
+<button id="fsBtn" title="Повноекранний режим (F)" aria-label="Повноекранний режим">⛶</button>
+
+<script>
+/* ФОТО підтягуються автоматично з Wikipedia / Wikimedia Commons (потрібен інтернет).
+   ["w","Назва статті"] — головне фото статті; ["c","запит"] — пошук фото на Commons; або прямий URL рядком. */
+const SRC={
+hbs:["w","Baker Library/Bloomberg Center"],gsb:["w","Stanford Graduate School of Business"],ge:["w","Jack Welch"],
+siemens:["w","Siemensstadt"],bosch:["w","Robert Bosch"],dmba:["w","Mannheim Palace"],
+toyota:[["w","Taiichi Ohno"],["w","Toyota Production System"],["w","Toyota Motor Corporation"],["w","Toyota, Aichi"]],honda:[["w","Soichiro Honda"],["w","Honda"]],
+cmi:["w","Chartered Management Institute"],lbs:["w","London Business School"],unilever:["w","Unilever House"],
+imd:["w","International Institute for Management Development"],nestle:["w","Vevey"],abb:["w","Zürich"],
+hec:["w","HEC Paris"],insead:["w","INSEAD"],ena:["w","École nationale d'administration"]};
+const EM={hbs:"🏛️",gsb:"🌴",ge:"⚙️",siemens:"🏭",bosch:"🔧",dmba:"🎓",toyota:"🚗",honda:"🏍️",cmi:"📜",lbs:"🏙️",unilever:"🌿",imd:"🏔️",nestle:"☕",abb:"🤖",hec:"🎩",insead:"🌍",ena:"🏛️"};
+
+const D=[
+{a:"#3b82f6",f:"us",t:"США: бізнес-школи та корпоративні університети",
+p:["Case Method (у HBS з 1920-х): студенти аналізують реальні ситуації й ухвалюють рішення як керівники","Теорія поєднується з практикою: кейси, проєкти, симуляції, зустрічі з практиками","Акцент на лідерстві, підприємницькому мисленні та інноваціях"],
+v:["Кейс","Аналіз","Дискусія","Рішення"],w:"Навчання «через рішення»: керівник тренує вибір в умовах невизначеності.",
+fa:"Stanford GSB засновано 1925 р. за ініціативою випускника Герберта Гувера. Кампус Knight Management Center відкрито 2011 р.; його назва — на честь Філа Найта, засновника Nike, який виділив 105 млн дол.",
+e:[["Harvard Business School","Заснована 1908 р.; метод кейсів — аналіз реальних ситуацій та управлінські рішення","hbs"],["Stanford GSB","Лідерство, підприємницьке мислення та інновації поруч із Кремнієвою долиною","gsb"],["General Electric, Crotonville","Корпоративний центр навчання керівників (з 1956 р.). На фото — Джек Велч","ge"]],
+s:"hbs.edu · gsb.stanford.edu · ge.com"},
+{a:"#d97706",f:"de",t:"Німеччина: дуальна освіта та практична підготовка",rev:1,
+p:["У моделі DHBW (Баден-Вюртемберг) фази навчання й роботи в компанії чергуються","Тісна співпраця університетів і підприємств","Розвиток професійних та управлінських компетентностей","Керівники, що розуміють виробничі процеси"],
+v:["Теорія","Практика","Теорія","Практика"],w:"Керівник, який пройшов шлях «знизу», розуміє процес, а не лише звітність.",
+fa:"Німецьке учнівство Ausbildung триває зазвичай 2–3,5 року. Перші дуальні програми вищої освіти з'явилися в Штутгарті 1974 р. (Berufsakademie, нині DHBW).",
+e:[["Siemens","Розвиток управлінських талантів і корпоративне навчання","siemens"],["Bosch","Учнівська майстерня з 1913 р., формування кадрового резерву. На фото — засновник","bosch"],["Німецькі MBA","Mannheim Business School, WHU, ESMT Berlin","dmba"]],
+s:"dhbw.de · siemens.com · bosch.com"},
+{a:"#dc2626",f:"jp",t:"Японія: безперервне навчання та внутрішній розвиток",
+p:["Довгостроковий розвиток працівника в межах компанії","Навчання на робочому місці (OJT) і наставництво","Ротація між підрозділами — погляд на бізнес «цілком»","Командна робота, колективні рішення, принцип Kaizen"],
+v:["Plan","Do","Check","Act"],w:"Kaizen («зміни на краще»): керівник розвивається щодня — малими кроками, разом із командою.",
+fa:"Принцип «гендзі гембуцу» — «піди й подивись сам»: керівники Toyota вивчають проблему на місці. А шнур «андон» дозволяє будь-якому працівникові зупинити конвеєр.",
+e:[["Toyota","Toyota Way: безперервне вдосконалення та повага до людей. Виробничу систему створив Тайїті Оно","toyota"],["Honda","Розвиток персоналу; відкриті групові дискусії «вайґая». На фото — засновник Соїтіро Хонда","honda"]],
+s:"toyota-global.com · global.honda"},
+{a:"#7c3aed",f:"gb",t:"Велика Британія: професійні стандарти та лідерство",rev:1,
+p:["Професійні програми підготовки менеджерів","Стандарти управлінських компетентностей","Розвиток лідерства через бізнес-школи","Коучинг, наставництво й оцінювання результатів"],
+v:["Освіта","Практика","Оцінювання","Chartered Manager"],w:"Професійна освіта + практичний розвиток = визнана кваліфікація керівника.",
+fa:"CMI заснований 1947 р. і надає статус Chartered Manager. London Business School — один із трьох партнерів програми Sloan Fellows разом із MIT Sloan і Stanford GSB.",
+e:[["Chartered Management Institute","Професійні кваліфікації, статус Chartered Manager","cmi"],["London Business School","Заснована 1964 р.; міжнародні програми управлінської освіти","lbs"],["Unilever","Future Leaders Programme, міжнародна кар'єрна мобільність","unilever"]],
+s:"managers.org.uk · london.edu · unilever.com"},
+{a:"#0d9488",f:"ch",t:"Швейцарія: міжнародна управлінська освіта",
+p:["Високий рівень бізнес-освіти, міжнародний склад програм","Розвиток міжкультурної комунікації","Стратегічне мислення й управління міжнародними командами","Executive Education — навчання досвідчених керівників"],
+v:["Досвід","Executive Education","Нова роль","Лідер команд"],w:"Фокус не на «першому дипломі», а на зростанні чинних керівників.",
+fa:"У Швейцарії чотири національні мови, тож міжкультурність — частина повсякдення. IMD утворено 1990 р. злиттям двох шкіл: IMEDE (Лозанна) та IMI (Женева).",
+e:[["IMD Business School","Лозанна: Executive Education для керівників міжнародних компаній","imd"],["Nestlé","Розвиток талантів і міжнародний обмін досвідом (штаб-квартира у Веве)","nestle"],["ABB","Утворена 1988 р. злиттям ASEA і Brown Boveri; штаб-квартира у Цюриху","abb"]],
+s:"imd.org · nestle.com · abb.com"},
+{a:"#2563eb",f:"fr",t:"Франція: grandes écoles та еліта управлінців",rev:1,
+p:["Grandes écoles: конкурсний відбір, нерідко після двох років підготовчих класів","Тісний зв'язок із бізнесом: стажування й корпоративні партнерства","Міжнародний характер: програми англійською, мережа кампусів","Executive Education для чинних керівників"],
+v:["Підготовчі класи","Grande école","Стажування","Кар'єра"],w:"Еліта управлінців формується через жорсткий відбір і сильну мережу випускників.",
+fa:"ENA, створена 1945 р., готувала вищих державних управлінців; з 2022 р. її замінив INSP. INSEAD (1957 р., Фонтенбло) має кампуси також у Сінгапурі та Абу-Дабі.",
+e:[["HEC Paris","Заснована 1881 р. Торговою палатою Парижа; MBA та Executive Education","hec"],["INSEAD","Міжнародна бізнес-школа з кампусами у Європі, Азії та на Близькому Сході","insead"],["ENA → INSP","Школа вищих державних управлінців (1945–2021), з 2022 р. — INSP","ena"]],
+s:"hec.edu · insead.edu · insp.gouv.fr"}];
+const C=d=>`<section class="s col" style="--a:${d.a}"><div class="r l"><h2 style="display:flex;align-items:center"><svg class="fg" viewBox="0 0 60 40"><use href="#f-${d.f}"/></svg>${d.t}</h2></div>
+<div class="cols m${d.rev?" rev":""}" style="${d.rev?"":""}"><div class="L"><ul>${d.p.map(x=>`<li class="r">${x}</li>`).join("")}</ul>
+<div class="viz">${d.v.map(x=>`<b class="r z">${x}</b>`).join('<i class="r">→</i>')}</div><p class="why r">💡 ${d.w}</p></div>
+<div class="R">${d.e.map(x=>`<div class="card r z"><div class="ph" data-k="${x[2]}" data-e="${EM[x[2]]}" data-c="${x[0]}"></div><div><h4>${x[0]}</h4><p>${x[1]}</p></div></div>`).join("")}</div></div>
+<div class="fact r">🔎 <b>Цікаво знати:</b> ${d.fa}</div><div class="src">Джерела: ${d.s}</div></section>`;
+mid.outerHTML=D.map(C).join("");
+document.querySelectorAll(".s").forEach(s=>s.querySelectorAll(".r").forEach((e,i)=>e.style.setProperty("--i",i)));
+
+const Q="origin=*&format=json&";
+async function pic(s){if(typeof s=="string")return s;const[t,q]=s,u=encodeURIComponent(q);
+ if(t=="w"){const j=await(await fetch(`https://en.wikipedia.org/w/api.php?action=query&${Q}redirects=1&prop=pageimages&piprop=thumbnail&pithumbsize=1000&titles=${u}`)).json();const p=Object.values(j.query.pages)[0];return p.thumbnail&&p.thumbnail.source}
+ const j=await(await fetch(`https://commons.wikimedia.org/w/api.php?action=query&${Q}generator=search&gsrnamespace=6&gsrlimit=25&gsrsearch=${u}%20filetype:bitmap&prop=imageinfo&iiprop=url|size|mime&iiurlwidth=1100`)).json();
+ const l=Object.values(j.query.pages).sort((a,b)=>a.index-b.index).map(p=>p.imageinfo&&p.imageinfo[0]).filter(i=>i&&i.mime=="image/jpeg"&&i.width>=1400&&i.height>=800);return l[0]&&l[0].thumburl}
+const load=u=>new Promise(r=>{const im=new Image();im.onload=()=>r(u);im.onerror=()=>r(null);im.src=u});
+document.querySelectorAll(".ph").forEach(async p=>{try{const v=SRC[p.dataset.k];let u=null;for(const c of(Array.isArray(v[0])?v:[v])){try{const x=await pic(c);if(x&&(u=await load(x)))break}catch(e){}}
+ if(!u)return;["fo","bl"].forEach(c=>{const i=document.createElement("i");i.className=c;i.style.backgroundImage=`url("${u}")`;p.prepend(i)});requestAnimationFrame(()=>p.classList.add("has"));
+ const s=p.closest(".s");let f=s.querySelector(".src");if(!f){f=document.createElement("div");f.className="src";s.append(f)}if(!f.textContent.includes("Wikimedia"))f.textContent=(f.textContent?f.textContent+" · ":"")+"Фото: Wikipedia / Wikimedia Commons"}catch(e){}});
+
+const S=[...document.querySelectorAll(".s")];let n=0;
+function go(k){n=Math.max(0,Math.min(S.length-1,k));S.forEach((e,i)=>e.classList.toggle("on",i==n));bar.style.width=(n+1)/S.length*100+"%";cnt.textContent=(n+1)+" / "+S.length}
+function fit(){const k=Math.min(innerWidth/1280,innerHeight/720);st.style.transform=`translate(${-640*k}px,${-360*k}px) scale(${k})`}
+addEventListener("resize",fit);fit();go(0);
+
+/* Повноекранний режим: кнопка ⛶ у правому нижньому куті та клавіша F (або «А» в українській розкладці) */
+const de=document.documentElement;
+const inFs=()=>document.fullscreenElement||document.webkitFullscreenElement;
+function toggleFs(){inFs()?(document.exitFullscreen||document.webkitExitFullscreen).call(document):(de.requestFullscreen||de.webkitRequestFullscreen).call(de)}
+function fsUpd(){fsBtn.textContent=inFs()?"✕":"⛶";fit()}
+fsBtn.addEventListener("click",e=>{e.stopPropagation();toggleFs();fsBtn.blur()});
+["fullscreenchange","webkitfullscreenchange"].forEach(t=>document.addEventListener(t,fsUpd));
+if(!(de.requestFullscreen||de.webkitRequestFullscreen))fsBtn.style.display="none";
+
+addEventListener("keydown",e=>{if(["ArrowRight"," ","PageDown"].includes(e.key))go(n+1);else if(["ArrowLeft","PageUp"].includes(e.key))go(n-1);else if(e.key=="Home")go(0);else if(e.key=="End")go(S.length-1);else if(["f","F","а","А"].includes(e.key))toggleFs()});
+addEventListener("click",e=>go(e.clientX>innerWidth/2?n+1:n-1));
+let tx;addEventListener("touchstart",e=>tx=e.touches[0].clientX);addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d<0?n+1:n-1)});
+</script>
+</body>
+</html>
